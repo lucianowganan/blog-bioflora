@@ -19,6 +19,8 @@
       img: '/img/produtos/passiflora.png', url: 'https://www.farmaciabioflora.com.br/passiflora-maracuja-300mg-com-60-capsulas/p' }
     ,{ id: 'colageno2', rotulo: 'Da nossa loja', cor: 'laranja', titulo: 'Colágeno Tipo II 40mg', texto: 'Não desnaturado, uma cápsula ao dia.', cta: 'Ver na loja →',
       img: '/img/produtos/colageno2.png', url: 'https://www.farmaciabioflora.com.br/colageno-tipo-2-generico-uc-ll/p' }
+    ,{ id: 'ghk', rotulo: 'Lançamento', cor: 'azul', titulo: 'Sérum GHK-Cu', texto: '+ triplo ácido hialurônico, 30 mL.', cta: 'Ver na loja →',
+      img: '/img/produtos/ghk.png', url: 'https://www.farmaciabioflora.com.br/serum-ghk-cu-triplo-acido-hialuronico/p' }
   ];
 
   function el(b, formato) {
