@@ -11,7 +11,7 @@
       img: '/img/produtos/melaleuca.png',
       url: 'https://www.farmaciabioflora.com.br/enxaguatorio-bucal-com-oe-melaleuca-antisseptico/p' },
     { id: 'whatsapp', rotulo: 'Bioflora', cor: 'vinho', titulo: 'Tem uma receita?', texto: 'Mande a foto pelo WhatsApp e receba o orçamento na hora.', cta: 'Pedir pelo WhatsApp →',
-      img: null, url: 'https://www.farmaciabioflora.com.br/atendimento/pedidos-whatsapp' },
+      img: null, url: 'https://wa.me/5535984493997?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Bioflora.' },
     { id: 'magnesio', rotulo: 'Da nossa loja', cor: 'laranja2', titulo: 'Blend 6 Magnésios', texto: 'Seis tipos de magnésio em uma cápsula.', cta: 'Ver na loja →',
       img: '/img/produtos/magnesio.png',
       url: 'https://www.farmaciabioflora.com.br/blend-6-magnesios/p' }
