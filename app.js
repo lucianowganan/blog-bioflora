@@ -82,8 +82,10 @@ var f=function(){b.classList.toggle('on',scrollY>600)};addEventListener('scroll'
 (function(){var box=document.querySelector('.recs');if(!box)return;
 var P=[
 {u:'/tipos-de-magnesio',t:'Tipos de magnésio: qual escolher',r:'Suplementos',img:'/img/capas/magnesio.jpg',c:'foto',tema:'suplementos sono'},
-{u:'/colageno-tipo-2-ou-hidrolisado',t:'Colágeno tipo 2 ou hidrolisado: qual escolher',r:'Articulações',img:'/img/capas/colageno.jpg',c:'foto',tema:'suplementos articulacoes'},
+{u:'/como-dormir-melhor',t:'Como dormir melhor: o guia do sono',r:'Guia completo',img:'/img/capas/sono.jpg',c:'foto',tema:'sono fitoterapicos'},
 {u:'/ghk-cu-para-que-serve',t:'GHK-Cu: o que é, para que serve e como usar',r:'Pele',img:'/img/capas/ghk-cu.jpg',c:'foto',tema:'pele'},
+{u:'/farmacia-de-manipulacao-como-funciona',t:'Farmácia de manipulação: o que é e como funciona',r:'Guia completo',img:'/img/capas/manipulacao.jpg',c:'foto',tema:'manipulacao'},
+{u:'/colageno-tipo-2-ou-hidrolisado',t:'Colágeno tipo 2 ou hidrolisado: qual escolher',r:'Articulações',img:'/img/capas/colageno.jpg',c:'foto',tema:'suplementos articulacoes'},
 {u:'/saude-das-articulacoes',t:'Saúde das articulações: o guia completo',r:'Guia completo',img:'/img/capas/articulacoes.jpg',c:'foto',tema:'suplementos fitoterapicos'},
 {u:'/passiflora-para-que-serve',t:'Passiflora: para que serve e como tomar',r:'Fitoterápico',img:'/img/capas/passiflora.jpg',c:'foto',tema:'fitoterapicos sono'},
 {u:'/amora-para-menopausa',t:'Amora para menopausa',r:'Saúde da mulher',img:'/img/capas/amora.jpg',c:'foto',tema:'fitoterapicos mulher'},

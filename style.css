@@ -481,3 +481,7 @@ p,li,summary{text-wrap:pretty}
 .isca.azul{background:radial-gradient(120% 140% at 90% 10%,#7fc7d6 0,#2a8ba3 40%,#0e2e38 100%);box-shadow:0 20px 40px -24px rgba(14,46,56,.6)}
 .isca.azul button{color:#17566a}
 .isca.azul .ok .check{color:#2a8ba3}
+
+/* isca roxa (sono, rótulo da Passiflora) */
+.isca.roxo{background:radial-gradient(120% 140% at 90% 10%,#b9a3e8 0,#6f4fc2 40%,#2a1852 100%);box-shadow:0 20px 40px -24px rgba(42,24,82,.6)}
+.isca.roxo button{color:#3a2370}.isca.roxo button:hover{background:#e6dcf7}.isca.roxo .ok .check{color:#6f4fc2}
