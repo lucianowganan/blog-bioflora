@@ -485,3 +485,10 @@ p,li,summary{text-wrap:pretty}
 /* isca roxa (sono, rótulo da Passiflora) */
 .isca.roxo{background:radial-gradient(120% 140% at 90% 10%,#b9a3e8 0,#6f4fc2 40%,#2a1852 100%);box-shadow:0 20px 40px -24px rgba(42,24,82,.6)}
 .isca.roxo button{color:#3a2370}.isca.roxo button:hover{background:#e6dcf7}.isca.roxo .ok .check{color:#6f4fc2}
+
+/* capa em vídeo (loop sem som) */
+.ahero .r.capa-foto video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+/* card lateral cresce com o texto (o botão não corta) */
+.ad-v{height:auto;min-height:380px!important}
+.ad-v .txt{flex:1 0 auto}
+.ad-v.vinho{min-height:240px!important}

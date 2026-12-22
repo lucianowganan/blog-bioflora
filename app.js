@@ -106,3 +106,6 @@ d.innerHTML='<p>Usamos cookies de análise (Google Analytics) para saber quais c
 d.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;salvar(b.dataset.v);d.remove()});document.body.appendChild(d)}
 if(v!=='sim'&&v!=='nao')abrir();
 document.querySelectorAll('[data-cookies-reabrir]').forEach(function(l){l.addEventListener('click',function(e){e.preventDefault();abrir()})});})();
+
+// Capa em vídeo: respeita quem pediu menos movimento no aparelho
+(function(){if(!matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.querySelectorAll('.capa-foto video').forEach(function(v){v.removeAttribute('autoplay');v.pause()});})();
