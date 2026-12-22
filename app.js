@@ -81,6 +81,11 @@ var f=function(){b.classList.toggle('on',scrollY>600)};addEventListener('scroll'
 // Leia também: 1 artigo do mesmo tema + 2 aleatórios
 (function(){var box=document.querySelector('.recs');if(!box)return;
 var P=[
+{u:'/manipulacao-veterinaria',t:'Manipulação veterinária: remédio sob medida para pets',r:'Pets',img:'/img/capas/vet.jpg',c:'foto',tema:'manipulacao pets'},
+{u:'/5-htp-para-que-serve',t:'5-HTP: para que serve e quem não deve usar',r:'Suplementos',img:'/img/capas/htp.jpg',c:'foto',tema:'sono suplementos'},
+{u:'/minoxidil-como-usar',t:'Minoxidil: como usar e quanto tempo esperar',r:'Cabelos',img:'/img/capas/cabelo.jpg',c:'foto',tema:'cabelo suplementos'},
+{u:'/magnesio-e-coenzima-q10',t:'Magnésio e coenzima Q10: dá para tomar juntos?',r:'Energia',img:'/img/capas/energia.jpg',c:'foto',tema:'suplementos'},
+{u:'/rotina-de-skincare',t:'Rotina de skincare: a ordem certa',r:'Pele',img:'/img/capas/skincare.jpg',c:'foto',tema:'pele'},
 {u:'/tipos-de-magnesio',t:'Tipos de magnésio: qual escolher',r:'Suplementos',img:'/img/capas/magnesio.jpg',c:'foto',tema:'suplementos sono'},
 {u:'/como-dormir-melhor',t:'Como dormir melhor: o guia do sono',r:'Guia completo',img:'/img/capas/sono.jpg',c:'foto',tema:'sono fitoterapicos'},
 {u:'/ghk-cu-para-que-serve',t:'GHK-Cu: o que é, para que serve e como usar',r:'Pele',img:'/img/capas/ghk-cu.jpg',c:'foto',tema:'pele'},

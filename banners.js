@@ -21,6 +21,16 @@
       img: '/img/produtos/colageno2.png', url: 'https://www.farmaciabioflora.com.br/colageno-tipo-2-generico-uc-ll/p' }
     ,{ id: 'ghk', rotulo: 'Lançamento', cor: 'azul', titulo: 'Sérum GHK-Cu', texto: '+ triplo ácido hialurônico, 30 mL.', cta: 'Ver na loja →',
       img: '/img/produtos/ghk.png', url: 'https://www.farmaciabioflora.com.br/serum-ghk-cu-triplo-acido-hialuronico/p' }
+    ,{ id: 'minoxidil', rotulo: 'Da nossa loja', cor: 'azul', titulo: 'Minoxidil Turbinado', texto: 'Minoxidil 5%, cafeína e capsicum, 60 mL.', cta: 'Ver na loja →',
+      img: '/img/produtos/minoxidil.png', url: 'https://www.farmaciabioflora.com.br/minoxidil-turbinado-60ml/p' }
+    ,{ id: 'q10', rotulo: 'Da nossa loja', cor: 'laranja', titulo: 'Coenzima Q10 100mg', texto: 'Uma cápsula por dia, 30 cápsulas.', cta: 'Ver na loja →',
+      img: '/img/produtos/q10.png', url: 'https://www.farmaciabioflora.com.br/coenzima-q10-100mg-30-capsulas-6360117c8e3bc/p' }
+    ,{ id: 'htp', rotulo: 'Da nossa loja', cor: 'roxo', titulo: '5-HTP 50mg', texto: '60 cápsulas, com orientação da farmacêutica.', cta: 'Ver na loja →',
+      img: '/img/produtos/htp.png', url: 'https://www.farmaciabioflora.com.br/5-htp-hidroxitriptofano-50mg/p' }
+    ,{ id: 'niacinamida', rotulo: 'Da nossa loja', cor: 'dourado', titulo: 'Sérum Niacinamida', texto: 'Vitamina B3 a 5%, 30 mL.', cta: 'Ver na loja →',
+      img: '/img/produtos/niacinamida.png', url: 'https://www.farmaciabioflora.com.br/serum-niacinamida/p' }
+    ,{ id: 'vet', rotulo: 'Bioflora Vet', cor: 'petverde', titulo: 'Receita do veterinário?', texto: 'Mande a foto pelo WhatsApp e receba o orçamento.', cta: 'Enviar a receita →',
+      img: null, url: 'https://wa.me/5535984493997?text=Ol%C3%A1!%20Quero%20manipular%20uma%20receita%20veterin%C3%A1ria.' }
   ];
 
   function el(b, formato) {

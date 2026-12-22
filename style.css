@@ -492,3 +492,14 @@ p,li,summary{text-wrap:pretty}
 .ad-v{height:auto;min-height:380px!important}
 .ad-v .txt{flex:1 0 auto}
 .ad-v.vinho{min-height:240px!important}
+
+/* isca verde (pets) */
+.isca.verde{background:radial-gradient(120% 140% at 90% 10%,#7fcfc0 0,#1f8a80 40%,#0b3532 100%);box-shadow:0 20px 40px -24px rgba(11,53,50,.6)}
+.isca.verde button{color:#0f5a54}.isca.verde button:hover{background:#cfeae4}.isca.verde .ok .check{color:#1f8a80}
+.ad.petverde{background:radial-gradient(120% 140% at 85% 30%,#7fcfc0 0,#1f8a80 45%,#0b3532 100%)}
+.ad-v.petverde{min-height:240px!important}
+
+/* links no meio do texto ficam visíveis */
+.prose p a:not(.pill),.prose li a:not(.pill),.prose td a:not(.pill){color:#9f1237;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.prose .isca p a{color:inherit}
+@media(max-width:700px){.isca input{flex:none;min-height:46px}}
