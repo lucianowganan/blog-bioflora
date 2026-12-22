@@ -81,6 +81,8 @@ var f=function(){b.classList.toggle('on',scrollY>600)};addEventListener('scroll'
 // Leia também: 1 artigo do mesmo tema + 2 aleatórios
 (function(){var box=document.querySelector('.recs');if(!box)return;
 var P=[
+{u:'/tipos-de-magnesio',t:'Tipos de magnésio: qual escolher',r:'Suplementos',img:'/img/capas/magnesio.jpg',c:'foto',tema:'suplementos sono'},
+{u:'/colageno-tipo-2-ou-hidrolisado',t:'Colágeno tipo 2 ou hidrolisado: qual escolher',r:'Articulações',img:'/img/capas/colageno.jpg',c:'foto',tema:'suplementos articulacoes'},
 {u:'/ghk-cu-para-que-serve',t:'GHK-Cu: o que é, para que serve e como usar',r:'Pele',img:'/img/capas/ghk-cu.jpg',c:'foto',tema:'pele'},
 {u:'/saude-das-articulacoes',t:'Saúde das articulações: o guia completo',r:'Guia completo',img:'/img/capas/articulacoes.jpg',c:'foto',tema:'suplementos fitoterapicos'},
 {u:'/passiflora-para-que-serve',t:'Passiflora: para que serve e como tomar',r:'Fitoterápico',img:'/img/capas/passiflora.jpg',c:'foto',tema:'fitoterapicos sono'},
