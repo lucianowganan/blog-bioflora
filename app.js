@@ -137,6 +137,7 @@ var f=function(){b.classList.toggle('on',scrollY>600)};addEventListener('scroll'
 // Leia também: 1 artigo do mesmo tema + 2 aleatórios
 (function(){var box=document.querySelector('.recs');if(!box)return;
 var P=[
+{u:'/capsule-cream',t:'Capsule Cream: o que é e como usar',r:'Pele',img:'/img/capas/capsule-cream.jpg',c:'foto',tema:'pele'},
 {u:'/manipulacao-veterinaria',t:'Manipulação veterinária: remédio sob medida para pets',r:'Pets',img:'/img/capas/vet.jpg',c:'foto',tema:'pets manipulacao'},
 {u:'/5-htp-para-que-serve',t:'5-HTP: para que serve e quem não deve usar',r:'Suplementos',img:'/img/capas/htp.jpg',c:'foto',tema:'sono suplementos'},
 {u:'/minoxidil-como-usar',t:'Minoxidil: como usar e quanto tempo esperar',r:'Cabelos',img:'/img/capas/cabelo.jpg',c:'foto',tema:'pele'},
