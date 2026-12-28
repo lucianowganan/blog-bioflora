@@ -29,6 +29,14 @@
       img: '/img/produtos/htp.png', url: 'https://www.farmaciabioflora.com.br/5-htp-hidroxitriptofano-50mg/p' }
     ,{ id: 'niacinamida', rotulo: 'Da nossa loja', cor: 'dourado', titulo: 'Sérum Niacinamida', texto: 'Vitamina B3 a 5%, 30 mL.', cta: 'Ver na loja →',
       img: '/img/produtos/niacinamida.png', url: 'https://www.farmaciabioflora.com.br/serum-niacinamida/p' }
+    ,{ id: 'biosil', rotulo: 'Da nossa loja', cor: 'azul', titulo: 'BioSil 520mg', texto: 'Silício com colina, uma cápsula ao dia.', cta: 'Ver na loja →',
+      img: '/img/produtos/biosil.png', url: 'https://www.farmaciabioflora.com.br/biosil-520mg-30-capsulas/p' }
+    ,{ id: 'synake', rotulo: 'Da nossa loja', cor: 'dourado', titulo: 'Creme Syn-Ake 3%', texto: 'Com Densiskin D+1, 30 g.', cta: 'Ver na loja →',
+      img: '/img/produtos/synake.png', url: 'https://www.farmaciabioflora.com.br/syn-ake-veneno-de-cobra-efeito-botox/p' }
+    ,{ id: 'curcuma', rotulo: 'Da nossa loja', cor: 'laranja', titulo: 'Cúrcuma 500mg', texto: 'Extrato com 95% de curcuminoides.', cta: 'Ver na loja →',
+      img: '/img/produtos/curcuma.png', url: 'https://www.farmaciabioflora.com.br/curcuma-longa-500mg-60-capsulas-6360117c57b4e/p' }
+    ,{ id: 'probioticos', rotulo: 'Da nossa loja', cor: 'laranja', titulo: 'Pool de Probióticos', texto: 'Sete microrganismos e fibras, 30 cápsulas.', cta: 'Ver na loja →',
+      img: '/img/produtos/probioticos.png', url: 'https://www.farmaciabioflora.com.br/pool-de-probioticos/p' }
     ,{ id: 'vet', rotulo: 'Bioflora Vet', cor: 'petverde', titulo: 'Receita do veterinário?', texto: 'Mande a foto pelo WhatsApp e receba o orçamento.', cta: 'Enviar a receita →',
       img: null, url: 'https://wa.me/5535984493997?text=Ol%C3%A1!%20Quero%20manipular%20uma%20receita%20veterin%C3%A1ria.' }
   ];

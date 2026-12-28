@@ -137,6 +137,12 @@ var f=function(){b.classList.toggle('on',scrollY>600)};addEventListener('scroll'
 // Leia também: 1 artigo do mesmo tema + 2 aleatórios
 (function(){var box=document.querySelector('.recs');if(!box)return;
 var P=[
+{u:'/menopausa-e-climaterio',t:'Menopausa e climatério: o guia completo',r:'Guia completo',img:'/img/capas/menopausa.jpg',c:'foto',tema:'mulher'},
+{u:'/biosil-para-que-serve',t:'BioSil: composição, para que serve e como tomar',r:'Suplementos',img:'/img/capas/biosil.jpg',c:'foto',tema:'suplementos pele'},
+{u:'/syn-ake-veneno-de-cobra',t:'Syn-Ake: tem mesmo veneno de cobra?',r:'Pele',img:'/img/capas/synake.jpg',c:'foto',tema:'pele'},
+{u:'/curcuma-para-que-serve',t:'Cúrcuma: para que serve e como tomar',r:'Fitoterápico',img:'/img/capas/curcuma.jpg',c:'foto',tema:'fitoterapicos articulacoes'},
+{u:'/probioticos-para-que-servem',t:'Probióticos: para que servem e quando tomar',r:'Suplementos',img:'/img/capas/probioticos.jpg',c:'foto',tema:'suplementos'},
+{u:'/receita-manipulada',t:'Receita manipulada: o que precisa ter e validade',r:'Manipulação',img:'/img/capas/receita.jpg',c:'foto',tema:'manipulacao'},
 {u:'/capsule-cream',t:'Capsule Cream: o que é e como usar',r:'Pele',img:'/img/capas/capsule-cream.jpg',c:'foto',tema:'pele'},
 {u:'/manipulacao-veterinaria',t:'Manipulação veterinária: remédio sob medida para pets',r:'Pets',img:'/img/capas/vet.jpg',c:'foto',tema:'pets manipulacao'},
 {u:'/5-htp-para-que-serve',t:'5-HTP: para que serve e quem não deve usar',r:'Suplementos',img:'/img/capas/htp.jpg',c:'foto',tema:'sono suplementos'},
